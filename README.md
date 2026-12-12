@@ -23,9 +23,6 @@ python -m run --lab all --seed 42 --truncated
 
 # 4. Запуск автотестов модели, оракула и алгоритмов
 python -m pytest -v
-
-# 5. Сборка единого отчёта DOCX (по стандарту СПбГЭТУ «ЛЭТИ» / ГОСТ 7.32-2017)
-python -m src.report_docx
 ```
 
 ## Структура проекта
@@ -41,7 +38,6 @@ python -m src.report_docx
 - `src/labs/lab5_local_search.py` — локальный поиск (Best, First, Stochastic, VNS) и гибридные схемы ГА (`post`, `memetic`, `vns_stagnation`);
 - `src/labs/lab6_hyperheuristic.py` — гиперэвристический арбитр (UCB1, по скорости прироста, портфель без обратной связи) над пулом из 5 эвристик;
 - `src/experiments.py`, `src/plotting.py` — серийные расчёты и генерация графиков;
-- `src/report_docx.py` — сборка отчёта `Нерпин-Е-otchet.docx`;
 - `results/`, `figures/` — сохранённые метрики прогонов (JSON) и графики (PNG);
 - `tests/test_all.py` — модульные и интеграционные тесты;
-- `Нерпин-Е-otchet.docx` — готовый единый отчёт по ЛР 1–6.
+- `Нерпин-Е-otchet.docx` — готовый отчёт по ЛР 1–6.
