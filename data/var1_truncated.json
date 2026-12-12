@@ -1,0 +1,3189 @@
+{
+  "meta": {
+    "variant": "1_truncated",
+    "name": "Вариант 1 (усечённый фонд для контроля и анализа O(N*K))",
+    "seed": 42,
+    "total_flats": 165,
+    "total_fund_area": 12793,
+    "mean_flat_area": 77.5333,
+    "nominal_R": 14690.0,
+    "effective_R": 6180.28,
+    "distributed_flats_target": 95,
+    "sum_commission_fund": 193,
+    "sum_commission_plan": 98,
+    "owners_count": 96
+  },
+  "fund": [
+    {
+      "id": 0,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 1,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 2,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 3,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 4,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 5,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 6,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 7,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 8,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 9,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 10,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 11,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 12,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 13,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 14,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 15,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 16,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 17,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 18,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 19,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 20,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 21,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 22,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 23,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 24,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 25,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 26,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 27,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 28,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 29,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 30,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 31,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 32,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 33,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 34,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 35,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 36,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 37,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 38,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 39,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 40,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 41,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 42,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 43,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 44,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 45,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 46,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 47,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 48,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 49,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 50,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 51,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 52,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 53,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 54,
+      "building": 1,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 55,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 56,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 57,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 58,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 59,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 2,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 60,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 61,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 62,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 63,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 64,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 3,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 65,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 66,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 67,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 68,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 69,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 4,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 70,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 71,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 72,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 73,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 74,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 5,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 75,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 76,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 77,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 78,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 79,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 6,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 80,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 81,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 82,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 83,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 84,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 7,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 85,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 86,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 87,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 88,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 89,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 8,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 90,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 91,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 92,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 93,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 94,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 9,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 95,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 96,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 97,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 98,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 99,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 10,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 100,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 101,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 102,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 103,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 104,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 11,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 105,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 1,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 106,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 2,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 107,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 3,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 108,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 4,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 109,
+      "building": 2,
+      "building_type": "plain",
+      "floor": 12,
+      "col": 5,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 110,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 2,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 111,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 2,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 112,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 2,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 113,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 2,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 114,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 2,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 115,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 3,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 116,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 3,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 117,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 3,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 118,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 3,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 119,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 3,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 120,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 4,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 121,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 4,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 122,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 4,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 123,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 4,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 124,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 4,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 125,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 5,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 126,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 5,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 127,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 5,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 128,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 5,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 129,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 5,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 130,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 6,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 131,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 6,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 132,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 6,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 133,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 6,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 134,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 6,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 135,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 7,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 136,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 7,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 137,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 7,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 138,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 7,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 139,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 7,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 140,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 8,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 141,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 8,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 142,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 8,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 143,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 8,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 144,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 8,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 145,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 9,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 146,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 9,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 147,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 9,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 148,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 9,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 149,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 9,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 150,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 10,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 151,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 10,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 152,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 10,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 153,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 10,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 154,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 10,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 155,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 11,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 156,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 11,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 157,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 11,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 158,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 11,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 159,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 11,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 160,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 12,
+      "col": 1,
+      "rooms": 3,
+      "area": 140
+    },
+    {
+      "id": 161,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 12,
+      "col": 2,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 162,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 12,
+      "col": 3,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 163,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 12,
+      "col": 4,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 164,
+      "building": 3,
+      "building_type": "elite",
+      "floor": 12,
+      "col": 5,
+      "rooms": 3,
+      "area": 110
+    }
+  ],
+  "institutions": [
+    {
+      "id": 0,
+      "name": "ИДСТУ",
+      "rates": 83,
+      "quota_nominal": 1759.41,
+      "quota_effective": 740.21,
+      "commission_flats_fund": 23,
+      "commission_flats_plan": 12,
+      "owners_count": 11
+    },
+    {
+      "id": 1,
+      "name": "ИЗК",
+      "rates": 150,
+      "quota_nominal": 3179.65,
+      "quota_effective": 1337.72,
+      "commission_flats_fund": 42,
+      "commission_flats_plan": 21,
+      "owners_count": 21
+    },
+    {
+      "id": 2,
+      "name": "ИСЗФ",
+      "rates": 300,
+      "quota_nominal": 6359.31,
+      "quota_effective": 2675.45,
+      "commission_flats_fund": 83,
+      "commission_flats_plan": 42,
+      "owners_count": 42
+    },
+    {
+      "id": 3,
+      "name": "ЛИН",
+      "rates": 70,
+      "quota_nominal": 1483.84,
+      "quota_effective": 624.27,
+      "commission_flats_fund": 20,
+      "commission_flats_plan": 10,
+      "owners_count": 10
+    },
+    {
+      "id": 4,
+      "name": "ИХ",
+      "rates": 90,
+      "quota_nominal": 1907.79,
+      "quota_effective": 802.63,
+      "commission_flats_fund": 25,
+      "commission_flats_plan": 13,
+      "owners_count": 12
+    }
+  ],
+  "owners": [
+    {
+      "orig_id": 48,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 0
+    },
+    {
+      "orig_id": 89,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 9,
+      "floor_max": 10,
+      "strict_count": 6,
+      "id": 1
+    },
+    {
+      "orig_id": 22,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 9,
+      "strict_count": 24,
+      "id": 2
+    },
+    {
+      "orig_id": 37,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 8,
+      "floor_max": 12,
+      "strict_count": 30,
+      "id": 3
+    },
+    {
+      "orig_id": 56,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 10,
+      "strict_count": 30,
+      "id": 4
+    },
+    {
+      "orig_id": 73,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 9,
+      "floor_max": 11,
+      "strict_count": 18,
+      "id": 5
+    },
+    {
+      "orig_id": 92,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 10,
+      "strict_count": 30,
+      "id": 6
+    },
+    {
+      "orig_id": 70,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 7
+    },
+    {
+      "orig_id": 72,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 3,
+      "strict_count": 12,
+      "id": 8
+    },
+    {
+      "orig_id": 12,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 9
+    },
+    {
+      "orig_id": 16,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 10
+    },
+    {
+      "orig_id": 40,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 8,
+      "strict_count": 9,
+      "id": 11
+    },
+    {
+      "orig_id": 43,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 6,
+      "strict_count": 15,
+      "id": 12
+    },
+    {
+      "orig_id": 52,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 4,
+      "floor_max": 7,
+      "strict_count": 12,
+      "id": 13
+    },
+    {
+      "orig_id": 59,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 8,
+      "strict_count": 6,
+      "id": 14
+    },
+    {
+      "orig_id": 63,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 11,
+      "floor_max": 12,
+      "strict_count": 6,
+      "id": 15
+    },
+    {
+      "orig_id": 77,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 16
+    },
+    {
+      "orig_id": 84,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 17
+    },
+    {
+      "orig_id": 91,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 18
+    },
+    {
+      "orig_id": 1,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 19
+    },
+    {
+      "orig_id": 8,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 20
+    },
+    {
+      "orig_id": 9,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 21
+    },
+    {
+      "orig_id": 10,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 22
+    },
+    {
+      "orig_id": 15,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 5,
+      "floor_max": 6,
+      "strict_count": 12,
+      "id": 23
+    },
+    {
+      "orig_id": 20,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 24
+    },
+    {
+      "orig_id": 27,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 8,
+      "strict_count": 12,
+      "id": 25
+    },
+    {
+      "orig_id": 36,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 4,
+      "floor_max": 8,
+      "strict_count": 30,
+      "id": 26
+    },
+    {
+      "orig_id": 38,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 3,
+      "floor_max": 6,
+      "strict_count": 24,
+      "id": 27
+    },
+    {
+      "orig_id": 42,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 28
+    },
+    {
+      "orig_id": 60,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 29
+    },
+    {
+      "orig_id": 80,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 9,
+      "strict_count": 18,
+      "id": 30
+    },
+    {
+      "orig_id": 81,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 8,
+      "strict_count": 18,
+      "id": 31
+    },
+    {
+      "orig_id": 82,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 5,
+      "floor_max": 8,
+      "strict_count": 24,
+      "id": 32
+    },
+    {
+      "orig_id": 83,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 33
+    },
+    {
+      "orig_id": 85,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 34
+    },
+    {
+      "orig_id": 95,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 35
+    },
+    {
+      "orig_id": 2,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 11,
+      "strict_count": 30,
+      "id": 36
+    },
+    {
+      "orig_id": 23,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 37
+    },
+    {
+      "orig_id": 24,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 9,
+      "strict_count": 24,
+      "id": 38
+    },
+    {
+      "orig_id": 34,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 3,
+      "floor_max": 5,
+      "strict_count": 18,
+      "id": 39
+    },
+    {
+      "orig_id": 41,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 40
+    },
+    {
+      "orig_id": 47,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 9,
+      "strict_count": 24,
+      "id": 41
+    },
+    {
+      "orig_id": 61,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 42
+    },
+    {
+      "orig_id": 74,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 43
+    },
+    {
+      "orig_id": 87,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 44
+    },
+    {
+      "orig_id": 90,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 3,
+      "floor_max": 6,
+      "strict_count": 24,
+      "id": 45
+    },
+    {
+      "orig_id": 5,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 5,
+      "floor_max": 8,
+      "strict_count": 12,
+      "id": 46
+    },
+    {
+      "orig_id": 14,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 47
+    },
+    {
+      "orig_id": 21,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 3,
+      "floor_max": 6,
+      "strict_count": 12,
+      "id": 48
+    },
+    {
+      "orig_id": 25,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 49
+    },
+    {
+      "orig_id": 45,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 5,
+      "strict_count": 12,
+      "id": 50
+    },
+    {
+      "orig_id": 66,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 51
+    },
+    {
+      "orig_id": 69,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 52
+    },
+    {
+      "orig_id": 3,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 53
+    },
+    {
+      "orig_id": 18,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 54
+    },
+    {
+      "orig_id": 50,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 55
+    },
+    {
+      "orig_id": 51,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 10,
+      "strict_count": 24,
+      "id": 56
+    },
+    {
+      "orig_id": 55,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 9,
+      "floor_max": 10,
+      "strict_count": 12,
+      "id": 57
+    },
+    {
+      "orig_id": 76,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 11,
+      "strict_count": 30,
+      "id": 58
+    },
+    {
+      "orig_id": 94,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 59
+    },
+    {
+      "orig_id": 28,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 11,
+      "floor_max": 12,
+      "strict_count": 12,
+      "id": 60
+    },
+    {
+      "orig_id": 71,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 61
+    },
+    {
+      "orig_id": 7,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 6,
+      "strict_count": 15,
+      "id": 62
+    },
+    {
+      "orig_id": 11,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 63
+    },
+    {
+      "orig_id": 17,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 64
+    },
+    {
+      "orig_id": 19,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 65
+    },
+    {
+      "orig_id": 32,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 3,
+      "floor_max": 4,
+      "strict_count": 6,
+      "id": 66
+    },
+    {
+      "orig_id": 33,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 4,
+      "floor_max": 6,
+      "strict_count": 9,
+      "id": 67
+    },
+    {
+      "orig_id": 35,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 11,
+      "strict_count": 15,
+      "id": 68
+    },
+    {
+      "orig_id": 44,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 3,
+      "floor_max": 7,
+      "strict_count": 15,
+      "id": 69
+    },
+    {
+      "orig_id": 46,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 5,
+      "floor_max": 9,
+      "strict_count": 15,
+      "id": 70
+    },
+    {
+      "orig_id": 53,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 8,
+      "floor_max": 12,
+      "strict_count": 15,
+      "id": 71
+    },
+    {
+      "orig_id": 64,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 72
+    },
+    {
+      "orig_id": 68,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 73
+    },
+    {
+      "orig_id": 78,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 10,
+      "floor_max": 11,
+      "strict_count": 6,
+      "id": 74
+    },
+    {
+      "orig_id": 79,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 75
+    },
+    {
+      "orig_id": 93,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 33,
+      "id": 76
+    },
+    {
+      "orig_id": 0,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 9,
+      "floor_max": 12,
+      "strict_count": 24,
+      "id": 77
+    },
+    {
+      "orig_id": 4,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 78
+    },
+    {
+      "orig_id": 6,
+      "inst_id": 0,
+      "inst_name": "ИДСТУ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 7,
+      "floor_max": 11,
+      "strict_count": 30,
+      "id": 79
+    },
+    {
+      "orig_id": 13,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 80
+    },
+    {
+      "orig_id": 26,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 81
+    },
+    {
+      "orig_id": 29,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 5,
+      "floor_max": 7,
+      "strict_count": 18,
+      "id": 82
+    },
+    {
+      "orig_id": 31,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 6,
+      "strict_count": 30,
+      "id": 83
+    },
+    {
+      "orig_id": 54,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 84
+    },
+    {
+      "orig_id": 57,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 85
+    },
+    {
+      "orig_id": 58,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 86
+    },
+    {
+      "orig_id": 62,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 9,
+      "floor_max": 12,
+      "strict_count": 24,
+      "id": 87
+    },
+    {
+      "orig_id": 65,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 88
+    },
+    {
+      "orig_id": 67,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 6,
+      "floor_max": 7,
+      "strict_count": 12,
+      "id": 89
+    },
+    {
+      "orig_id": 86,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 5,
+      "floor_max": 9,
+      "strict_count": 30,
+      "id": 90
+    },
+    {
+      "orig_id": 88,
+      "inst_id": 4,
+      "inst_name": "ИХ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 3,
+      "strict_count": 12,
+      "id": 91
+    },
+    {
+      "orig_id": 30,
+      "inst_id": 1,
+      "inst_name": "ИЗК",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 92
+    },
+    {
+      "orig_id": 39,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 93
+    },
+    {
+      "orig_id": 49,
+      "inst_id": 2,
+      "inst_name": "ИСЗФ",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 94
+    },
+    {
+      "orig_id": 75,
+      "inst_id": 3,
+      "inst_name": "ЛИН",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "preferred_buildings": [
+        1,
+        2,
+        3
+      ],
+      "floor_min": 2,
+      "floor_max": 12,
+      "strict_count": 66,
+      "id": 95
+    }
+  ]
+}

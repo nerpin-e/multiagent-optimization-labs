@@ -1,0 +1,38 @@
+variant: 1_truncated
+name: "Вариант 1 (усечённый фонд для контроля и анализа O(N*K))"
+seed: 42
+
+fund:
+  buildings: 3
+  plain_count: 2
+  elite_count: 1
+  floors: 12
+  flats_per_floor: 5
+  corner_upgrade: true
+  total_area: 14690
+  distributed_flats_target: 95
+
+quotas:
+  method: proportional
+  institutions: 5
+  institutes:
+    - {name: "ИДСТУ", rates: 83}
+    - {name: "ИЗК", rates: 150}
+    - {name: "ИСЗФ", rates: 300}
+    - {name: "ЛИН", rates: 70}
+    - {name: "ИХ", rates: 90}
+
+owners:
+  count: 96
+  min_rooms: 1
+  max_rooms: 3
+  rooms_weights: {1: 0.4, 2: 0.4, 3: 0.2}
+  preferred_buildings_prob: 0.6
+  preferred_floors_prob: 0.4
+  statuses: ["доктор", "кандидат", "директор", "остальные"]
+  status_mix: [0.1, 0.2, 0.4, 0.3]
+  status_weights:
+    доктор: 1.0
+    директор: 0.9
+    кандидат: 0.8
+    остальные: 0.5

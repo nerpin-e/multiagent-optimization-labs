@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.log
+~$*
+Нерпин-Е-src.zip
+results/truncated/
+figures/truncated/
+МультиагентныеТехнологииРешенияОптимизационныхЗадач.pdf

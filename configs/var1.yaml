@@ -1,0 +1,43 @@
+variant: 1
+name: "Вариант 1 (полный фонд, базовый)"
+seed: 42
+
+fund:
+  buildings: 7
+  plain_count: 3
+  elite_count: 4
+  floors: 12                  # 1-й этаж коммерческий (исключён), жилые: 2..12
+  flats_per_floor: 5
+  corner_upgrade: false       # 110 -> 140 м² в одном элитном столбце (false для вар. 1)
+  total_area: 31700           # R: номинальный общий фонд по Прил. 5
+  distributed_flats_target: 255  # плановое число квартир комиссии («256 из 255»)
+
+quotas:
+  method: proportional        # proportional | largest_remainder
+  institutions: 10
+  institutes:
+    - {name: "ИДСТУ", rates: 83}
+    - {name: "ИЗК", rates: 150}
+    - {name: "ИСЗФ", rates: 300}
+    - {name: "ИГ", rates: 90}
+    - {name: "ИГХ", rates: 88}
+    - {name: "ЛИН", rates: 86}
+    - {name: "ИСЭМ", rates: 84}
+    - {name: "ИрИХ", rates: 82}
+    - {name: "СИФИБР", rates: 78}
+    - {name: "ИФ ИЛФ", rates: 74}
+
+owners:
+  count: 256
+  min_rooms: 1
+  max_rooms: 3
+  rooms_weights: {1: 0.4, 2: 0.4, 3: 0.2}  # распределение 1:4, 2:4, 3:2
+  preferred_buildings_prob: 0.6             # 60% — 3 приоритетных подъезда, 40% — любой
+  preferred_floors_prob: 0.4                # 40% — диапазон 2..5 этажей, 60% — любой
+  statuses: ["доктор", "кандидат", "директор", "остальные"]
+  status_mix: [0.1, 0.2, 0.4, 0.3]          # из Прил. 5
+  status_weights:
+    доктор: 1.0
+    директор: 0.9
+    кандидат: 0.8
+    остальные: 0.5
